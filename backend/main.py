@@ -5,8 +5,8 @@ import json
 import os
 
 app = FastAPI(title="Mock Calendly API")
-BOOKING_FILE = "bookings.json"
-
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BOOKING_FILE = os.path.join(BASE_DIR, "data", "bookings.json")
 appointment_types = {
     "Consultation": 30,
     "Follow-up": 15,
